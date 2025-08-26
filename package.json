@@ -1,0 +1,27 @@
+{
+  "name": "spv-zkp-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "phase1.js",
+  "type": "commonjs",
+  "scripts": {
+    "phase1": "node src/phase1.js",
+    "phase2": "node src/phase2.js",
+    "test": "node src/util.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "dotenv": "^17.2.1",
+    "merkletreejs": "^0.5.2",
+    "poseidon-solidity": "^0.0.5",
+    "protobufjs": "^7.5.3"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.26.3"
+  }
+}

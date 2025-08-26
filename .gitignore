@@ -1,0 +1,7 @@
+node_modules
+circuit_artifacts
+metrics
+blocks_folder
+pot_file
+spv_proof
+zkp
